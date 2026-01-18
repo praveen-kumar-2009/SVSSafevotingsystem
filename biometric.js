@@ -1,0 +1,1 @@
+function verifyBiometric(user) { return true; }

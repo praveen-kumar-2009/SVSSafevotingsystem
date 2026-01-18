@@ -1,0 +1,1 @@
+[{"id": "user1","password": "pass1","name": "John Doe","dob": "1990-01-01","address": "123 Street","aadhaarNumber": "1234-5678-9012","mobileNumber": "9999999999","email": "john@example.com","biometricFaceTemplate": "face123","biometricFingerprintTemplate": "fingerprint123","voted": false,"voteDate": null}]
